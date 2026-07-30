@@ -12,6 +12,6 @@ public class Practice {
 
         long num = 123456789;
         int newNum = (int)num;
-        System.out.println("new number is: " + newNum);
+        System.out.println("The new number is: " + newNum);
     }
 }
