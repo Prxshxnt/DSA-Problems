@@ -9,8 +9,6 @@ public class Testing {
         String result = (age > 18) ? "Adult" : "Minor" ;
         System.out.println(result);
 
-        System.out.println(age instanceof Integer );
-
     }
 
 }
