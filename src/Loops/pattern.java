@@ -320,6 +320,26 @@ public void pattern15() {
             System.out.println();
         }
     }
+
+     public void pattern21() {
+        int n = 4;
+
+        for (int i = 0; i < 2 * n - 1; i++) {
+            for (int j = 0; j < 2 * n - 1; j++) {
+
+                int top = i;
+                int left = j;
+                int right = (2 * n - 2) - j;
+                int bottom = (2 * n - 2) - i;
+
+                System.out.print(
+                    n - Math.min(Math.min(top, bottom),
+                                 Math.min(left, right))
+                );
+            }
+            System.out.println();
+        }
+    }
  public static void main(String[] args) {
 
     pattern pa = new pattern();
@@ -405,6 +425,10 @@ public void pattern15() {
     System.out.println();    
 
 
+    System.out.println("========== PATTERN 21 ==========");
+    pa.pattern21();
+    System.out.println(); 
+    
     System.out.println("========== ALL PATTERNS COMPLETED ==========");
 }
 }
